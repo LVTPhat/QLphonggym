@@ -1,0 +1,680 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|c:\\users\\nguye\\desktop\\nhom13_quanliphonggym\\qlphonggym\\phonggym3lop\\phonggym3lop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fgiahangt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fgiahangt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\phonggymmoidataset1.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\phonggymmoidataset1.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\phonggymmoidataset2.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\phonggymmoidataset2.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\phonggymmoidataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\phonggymmoidataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fsuanv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fsuanv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fsuahv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fsuahv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fsuakh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fsuakh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fthemkh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fthemkh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\functions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\functions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fthemkh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fthemkh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fthemhv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fthemhv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fthemnv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fthemnv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fsignup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fsignup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fbaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fbaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fthemsp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fthemsp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fthemtb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fthemtb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fxemgt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fxemgt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fsuatb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fsuatb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fsuasp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fsuasp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fsuahv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fsuahv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fgiahangt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fgiahangt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fsignup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fsignup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fbaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fbaocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\xtrareport1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\xtrareport1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fsuasp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fsuasp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fxemgt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fxemgt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fthemtb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fthemtb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fthemsp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fthemsp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fthemnv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fthemnv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fthemhv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fthemhv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fsuatb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fsuatb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fsuanv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fsuanv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fsuakh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fsuakh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\phonggym3lop\\fmain.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{A92B65C0-8617-40CD-B42C-B454DB6FD5D3}|PhongGym3Lop\\PhongGym3Lop.csproj|solutionrelative:phonggym3lop\\fmain.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PhongGymMoiDataSet2.xsd",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\PhongGymMoiDataSet2.xsd",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\PhongGymMoiDataSet2.xsd",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\PhongGymMoiDataSet2.xsd",
+              "RelativeToolTip": "PhongGym3Lop\\PhongGymMoiDataSet2.xsd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2025-05-13T11:18:27.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "fMain.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fMain.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fMain.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fMain.cs [Design]",
+              "RelativeToolTip": "PhongGym3Lop\\fMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:17:31.373Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "fMain.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fMain.Designer.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fMain.Designer.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fMain.Designer.cs",
+              "RelativeToolTip": "PhongGym3Lop\\fMain.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T07:16:10.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "fMain.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fMain.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fMain.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fMain.cs",
+              "RelativeToolTip": "PhongGym3Lop\\fMain.cs",
+              "ViewState": "AgIAAGoDAAAAAAAAAAAiwN8CAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:17:35.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\Form1.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\Form1.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\Form1.cs [Design]",
+              "RelativeToolTip": "PhongGym3Lop\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:21:10.135Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "fGiaHanGT.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fGiaHanGT.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fGiaHanGT.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fGiaHanGT.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fGiaHanGT.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:16:13.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PhongGymMoiDataSet1.xsd",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\PhongGymMoiDataSet1.xsd",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\PhongGymMoiDataSet1.xsd",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\PhongGymMoiDataSet1.xsd",
+              "RelativeToolTip": "PhongGym3Lop\\PhongGymMoiDataSet1.xsd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2025-05-13T11:18:28.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PhongGymMoiDataSet.xsd",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\PhongGymMoiDataSet.xsd",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\PhongGymMoiDataSet.xsd",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\PhongGymMoiDataSet.xsd",
+              "RelativeToolTip": "PhongGym3Lop\\PhongGymMoiDataSet.xsd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2025-05-13T11:18:28.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "fSuaHV.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fSuaHV.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fSuaHV.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fSuaHV.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fSuaHV.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:20:43.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "fSuaKH.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fSuaKH.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fSuaKH.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fSuaKH.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fSuaKH.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:20:31.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "fMain.resx",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fMain.resx",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fMain.resx",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fMain.resx",
+              "RelativeToolTip": "PhongGym3Lop\\fMain.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-05-22T07:16:02.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "fSuaNV.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fSuaNV.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fSuaNV.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fSuaNV.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fSuaNV.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:20:16.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "fThemKH.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fThemKH.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fThemKH.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fThemKH.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fThemKH.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:19:26.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Functions.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\Functions.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\Functions.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\Functions.cs",
+              "RelativeToolTip": "PhongGym3Lop\\Functions.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwFcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:18:36.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "fThemKH.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fThemKH.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fThemKH.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fThemKH.cs",
+              "RelativeToolTip": "PhongGym3Lop\\fThemKH.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAYwDwAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:19:27.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "fThemHV.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fThemHV.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fThemHV.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fThemHV.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fThemHV.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:19:38.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "fThemNV.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fThemNV.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fThemNV.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fThemNV.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fThemNV.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:19:15.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "fSignUp.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fSignUp.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fSignUp.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fSignUp.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fSignUp.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:20:56.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "fBaoCao.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fBaoCao.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fBaoCao.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fBaoCao.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fBaoCao.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:13:46.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "fThemSP.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fThemSP.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fThemSP.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fThemSP.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fThemSP.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:19:05.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "fThemTB.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fThemTB.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fThemTB.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fThemTB.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fThemTB.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:18:52.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "fXemGT.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fXemGT.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fXemGT.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fXemGT.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fXemGT.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:18:30.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "fSuaTB.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fSuaTB.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fSuaTB.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fSuaTB.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fSuaTB.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:19:50.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "fSuaSP.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fSuaSP.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fSuaSP.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fSuaSP.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fSuaSP.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:20:04.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "fSuaHV.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fSuaHV.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fSuaHV.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fSuaHV.cs",
+              "RelativeToolTip": "PhongGym3Lop\\fSuaHV.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAQwIIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:20:45.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\Form1.Designer.cs",
+              "RelativeToolTip": "PhongGym3Lop\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAH0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T02:59:16.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\Form1.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\Form1.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\Form1.cs",
+              "RelativeToolTip": "PhongGym3Lop\\Form1.cs",
+              "ViewState": "AgIAAKUAAAAAAAAAAAApwLYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:21:11.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "fGiaHanGT.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fGiaHanGT.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fGiaHanGT.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fGiaHanGT.cs",
+              "RelativeToolTip": "PhongGym3Lop\\fGiaHanGT.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAQwHUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:16:14.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "fBaoCao.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fBaoCao.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fBaoCao.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fBaoCao.cs",
+              "RelativeToolTip": "PhongGym3Lop\\fBaoCao.cs",
+              "ViewState": "AgIAAKcBAAAAAAAAAIAwwMMBAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:13:48.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "fSignUp.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fSignUp.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fSignUp.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fSignUp.cs",
+              "RelativeToolTip": "PhongGym3Lop\\fSignUp.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAgwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:20:58.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "XtraReport1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\XtraReport1.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\XtraReport1.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\New folder\\PhongGym3Lop\\PhongGym3Lop\\XtraReport1.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\New folder\\PhongGym3Lop\\PhongGym3Lop\\XtraReport1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:18:12.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "fSuaSP.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fSuaSP.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fSuaSP.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fSuaSP.cs",
+              "RelativeToolTip": "PhongGym3Lop\\fSuaSP.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAA9wEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:20:06.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "fThemNV.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fThemNV.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fThemNV.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fThemNV.cs",
+              "RelativeToolTip": "PhongGym3Lop\\fThemNV.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:19:16.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "fThemTB.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fThemTB.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fThemTB.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fThemTB.cs",
+              "RelativeToolTip": "PhongGym3Lop\\fThemTB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:18:54.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\Program.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\Program.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\Program.cs",
+              "RelativeToolTip": "PhongGym3Lop\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:18:12.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "fXemGT.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fXemGT.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fXemGT.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fXemGT.cs",
+              "RelativeToolTip": "PhongGym3Lop\\fXemGT.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:18:34.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "fThemSP.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fThemSP.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fThemSP.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fThemSP.cs",
+              "RelativeToolTip": "PhongGym3Lop\\fThemSP.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:19:07.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "fThemHV.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fThemHV.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fThemHV.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fThemHV.cs",
+              "RelativeToolTip": "PhongGym3Lop\\fThemHV.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBAAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:19:39.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "fSuaTB.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fSuaTB.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fSuaTB.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fSuaTB.cs",
+              "RelativeToolTip": "PhongGym3Lop\\fSuaTB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:19:52.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "fSuaNV.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fSuaNV.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fSuaNV.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fSuaNV.cs",
+              "RelativeToolTip": "PhongGym3Lop\\fSuaNV.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAcwA8AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:20:17.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "fSuaKH.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fSuaKH.cs",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\fSuaKH.cs",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\fSuaKH.cs",
+              "RelativeToolTip": "PhongGym3Lop\\fSuaKH.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T11:20:32.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\packages.config",
+              "RelativeDocumentMoniker": "PhongGym3Lop\\packages.config",
+              "ToolTip": "C:\\Users\\nguye\\Desktop\\Nhom13_QuanliphongGym\\QLPhongGym\\PhongGym3Lop\\PhongGym3Lop\\packages.config",
+              "RelativeToolTip": "PhongGym3Lop\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-05-13T11:18:29.693Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

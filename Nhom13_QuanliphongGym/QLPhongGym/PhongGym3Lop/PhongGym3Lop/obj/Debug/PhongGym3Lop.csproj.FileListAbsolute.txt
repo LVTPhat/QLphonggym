@@ -1,0 +1,632 @@
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\PhongGym3Lop.exe.config
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\PhongGym3Lop.exe
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\PhongGym3Lop.pdb
+D:\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.Form1.resources
+D:\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.Properties.Resources.resources
+D:\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.csproj.GenerateResource.cache
+D:\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.csproj.CoreCompileInputs.cache
+D:\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.exe
+D:\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.pdb
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Guna.UI.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.csproj.CopyComplete
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Guna.UI2.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fSignUp.resources
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Pdf.v19.2.Core.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Data.v19.2.xml
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Printing.v19.2.Core.xml
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Sparkline.v19.2.Core.xml
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Utils.v19.2.xml
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraEditors.v19.2.xml
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Pdf.v19.2.Core.xml
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\DevExpress.Data.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\DevExpress.Data.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\DevExpress.Data.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\DevExpress.Data.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\DevExpress.Printing.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\DevExpress.Printing.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\DevExpress.Printing.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\DevExpress.Printing.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\DevExpress.Sparkline.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\DevExpress.Sparkline.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\DevExpress.Sparkline.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\DevExpress.Sparkline.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\DevExpress.Utils.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\DevExpress.Utils.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\DevExpress.Utils.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\DevExpress.Utils.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\DevExpress.XtraEditors.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\DevExpress.XtraEditors.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\DevExpress.XtraEditors.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\DevExpress.XtraEditors.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\DevExpress.Pdf.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\DevExpress.Pdf.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\DevExpress.Pdf.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\DevExpress.Pdf.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fMain.resources
+D:\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fThemHV.resources
+D:\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fSuaHV.resources
+D:\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fThemSP.resources
+D:\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fSuaSP.resources
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Data.v19.2.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Printing.v19.2.Core.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Sparkline.v19.2.Core.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Utils.v19.2.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraEditors.v19.2.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fThemTB.resources
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Charts.v19.2.Core.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.CodeParser.v19.2.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.DataAccess.v19.2.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.DataAccess.v19.2.UI.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Office.v19.2.Core.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.PivotGrid.v19.2.Core.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.RichEdit.v19.2.Core.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.RichEdit.v19.2.Export.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Utils.v19.2.UI.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Xpo.v19.2.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraBars.v19.2.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraCharts.v19.2.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraCharts.v19.2.Extensions.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraCharts.v19.2.Wizard.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraGauges.v19.2.Core.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraGrid.v19.2.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraLayout.v19.2.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraNavBar.v19.2.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraPivotGrid.v19.2.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraPrinting.v19.2.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraReports.v19.2.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraReports.v19.2.Extensions.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraRichEdit.v19.2.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraTreeList.v19.2.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraVerticalGrid.v19.2.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraDiagram.v19.2.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Diagram.v19.2.Core.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Images.v19.2.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.DataAccess.v19.2.xml
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.DataAccess.v19.2.UI.xml
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Office.v19.2.Core.xml
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.PivotGrid.v19.2.Core.xml
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.RichEdit.v19.2.Core.xml
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Utils.v19.2.UI.xml
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Xpo.v19.2.xml
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraBars.v19.2.xml
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraCharts.v19.2.xml
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraCharts.v19.2.Wizard.xml
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraGauges.v19.2.Core.xml
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraGrid.v19.2.xml
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraLayout.v19.2.xml
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraNavBar.v19.2.xml
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraPivotGrid.v19.2.xml
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraPrinting.v19.2.xml
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraReports.v19.2.xml
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraReports.v19.2.Extensions.xml
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraRichEdit.v19.2.xml
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraTreeList.v19.2.xml
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraVerticalGrid.v19.2.xml
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraDiagram.v19.2.xml
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Diagram.v19.2.Core.xml
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\DevExpress.DataAccess.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\DevExpress.DataAccess.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\DevExpress.DataAccess.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\DevExpress.DataAccess.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\DevExpress.DataAccess.v19.2.UI.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\DevExpress.DataAccess.v19.2.UI.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\DevExpress.DataAccess.v19.2.UI.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\DevExpress.DataAccess.v19.2.UI.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\DevExpress.Office.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\DevExpress.Office.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\DevExpress.Office.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\DevExpress.Office.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\DevExpress.PivotGrid.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\DevExpress.PivotGrid.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\DevExpress.PivotGrid.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\DevExpress.PivotGrid.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\DevExpress.RichEdit.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\DevExpress.RichEdit.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\DevExpress.RichEdit.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\DevExpress.RichEdit.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\DevExpress.Utils.v19.2.UI.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\DevExpress.Utils.v19.2.UI.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\DevExpress.Utils.v19.2.UI.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\DevExpress.Utils.v19.2.UI.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\DevExpress.Xpo.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\DevExpress.Xpo.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\DevExpress.Xpo.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\DevExpress.Xpo.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\DevExpress.XtraBars.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\DevExpress.XtraBars.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\DevExpress.XtraBars.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\DevExpress.XtraBars.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\DevExpress.XtraCharts.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\DevExpress.XtraCharts.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\DevExpress.XtraCharts.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\DevExpress.XtraCharts.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\DevExpress.XtraCharts.v19.2.Wizard.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\DevExpress.XtraCharts.v19.2.Wizard.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\DevExpress.XtraCharts.v19.2.Wizard.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\DevExpress.XtraCharts.v19.2.Wizard.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\DevExpress.XtraGauges.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\DevExpress.XtraGauges.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\DevExpress.XtraGauges.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\DevExpress.XtraGauges.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\DevExpress.XtraGrid.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\DevExpress.XtraGrid.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\DevExpress.XtraGrid.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\DevExpress.XtraGrid.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\DevExpress.XtraLayout.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\DevExpress.XtraLayout.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\DevExpress.XtraLayout.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\DevExpress.XtraLayout.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\DevExpress.XtraNavBar.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\DevExpress.XtraNavBar.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\DevExpress.XtraNavBar.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\DevExpress.XtraNavBar.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\DevExpress.XtraPivotGrid.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\DevExpress.XtraPivotGrid.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\DevExpress.XtraPivotGrid.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\DevExpress.XtraPivotGrid.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\DevExpress.XtraPrinting.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\DevExpress.XtraPrinting.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\DevExpress.XtraPrinting.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\DevExpress.XtraPrinting.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\DevExpress.XtraReports.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\DevExpress.XtraReports.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\DevExpress.XtraReports.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\DevExpress.XtraReports.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\DevExpress.XtraReports.v19.2.Extensions.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\DevExpress.XtraReports.v19.2.Extensions.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\DevExpress.XtraReports.v19.2.Extensions.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\DevExpress.XtraReports.v19.2.Extensions.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\DevExpress.XtraRichEdit.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\DevExpress.XtraRichEdit.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\DevExpress.XtraRichEdit.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\DevExpress.XtraRichEdit.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\DevExpress.XtraTreeList.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\DevExpress.XtraTreeList.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\DevExpress.XtraTreeList.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\DevExpress.XtraTreeList.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\DevExpress.XtraVerticalGrid.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\DevExpress.XtraVerticalGrid.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\DevExpress.XtraVerticalGrid.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\DevExpress.XtraVerticalGrid.v19.2.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\DevExpress.Diagram.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\DevExpress.Diagram.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\DevExpress.Diagram.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\DevExpress.Diagram.v19.2.Core.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.exe.licenses
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.ReportViewer.Design.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\EnvDTE.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.VisualStudio.Shell.Interop.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.VisualStudio.Shell.Interop.8.0.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\stdole.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.VisualStudio.OLE.Interop.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.8.0.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.MSXML.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fBaoCao.resources
+D:\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.csproj.ResolveComReference.cache
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraCharts.v19.2.UI.dll
+D:\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraCharts.v19.2.UI.xml
+D:\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.XtraReport1.resources
+D:\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fThemNV.resources
+D:\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fSuaNV.resources
+D:\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fThemKH.resources
+D:\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fSuaKH.resources
+D:\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fSuaTB.resources
+D:\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fGiaHanGT.resources
+D:\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fXemGT.resources
+D:\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.csprojAssemblyReference.cache
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\PhongGym3Lop.exe.config
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\PhongGym3Lop.exe
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\PhongGym3Lop.pdb
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Charts.v24.2.Core.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.CodeParser.v24.2.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Data.Desktop.v24.2.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Data.v24.2.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.DataAccess.v24.2.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.DataAccess.v24.2.UI.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Drawing.v24.2.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Office.v24.2.Core.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Pdf.v24.2.Core.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.PivotGrid.v24.2.Core.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Printing.v24.2.Core.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.RichEdit.v24.2.Core.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.RichEdit.v24.2.Export.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Sparkline.v24.2.Core.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Utils.v24.2.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Utils.v24.2.UI.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Xpo.v24.2.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraBars.v24.2.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraCharts.v24.2.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraCharts.v24.2.Extensions.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraCharts.v24.2.UI.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraCharts.v24.2.Wizard.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraEditors.v24.2.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraGauges.v24.2.Core.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraGrid.v24.2.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraLayout.v24.2.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraNavBar.v24.2.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraPivotGrid.v24.2.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraPrinting.v24.2.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraReports.v24.2.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraReports.v24.2.Extensions.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraRichEdit.v24.2.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraTreeList.v24.2.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraVerticalGrid.v24.2.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\System.Text.Json.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\System.Memory.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraDiagram.v24.2.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Diagram.v24.2.Core.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Pdf.v24.2.Drawing.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.DataVisualization.v24.2.Core.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Images.v24.2.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\EnvDTE.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\System.ValueTuple.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\System.Buffers.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\stdole.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.VisualStudio.VSHelp.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.VisualStudio.ProjectAggregator.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.VisualStudio.ComponentModelHost.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.VisualStudio.TemplateWizardInterface.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\EnvDTE80.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.Build.Tasks.Core.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.VisualStudio.Data.Services.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\VSLangProj.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.VisualStudio.Data.Core.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\VSLangProj80.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.VisualStudio.ManagedInterfaces.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.VisualStudio.GraphModel.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.MSXML.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.Build.Utilities.Core.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.Build.Framework.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.VisualStudio.Interop.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\VSLangProj2.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.VisualStudio.Imaging.Interop.14.0.DesignTime.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Charts.v24.2.Core.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Drawing.v24.2.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Data.v24.2.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.DataAccess.v24.2.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.DataAccess.v24.2.UI.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Office.v24.2.Core.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Pdf.v24.2.Core.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.PivotGrid.v24.2.Core.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Printing.v24.2.Core.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.RichEdit.v24.2.Core.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Sparkline.v24.2.Core.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Data.Desktop.v24.2.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Utils.v24.2.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Utils.v24.2.UI.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Xpo.v24.2.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraBars.v24.2.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraCharts.v24.2.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraCharts.v24.2.UI.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraCharts.v24.2.Wizard.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraEditors.v24.2.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraGauges.v24.2.Core.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraGrid.v24.2.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraLayout.v24.2.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraNavBar.v24.2.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraPivotGrid.v24.2.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraPrinting.v24.2.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraReports.v24.2.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraReports.v24.2.Extensions.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraRichEdit.v24.2.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraTreeList.v24.2.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraVerticalGrid.v24.2.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraDiagram.v24.2.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Diagram.v24.2.Core.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Pdf.v24.2.Drawing.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\EnvDTE.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.VisualStudio.TemplateWizardInterface.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\EnvDTE80.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\VSLangProj.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\VSLangProj80.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\VSLangProj2.xml
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.csproj.AssemblyReference.cache
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.csproj.SuggestedBindingRedirects.cache
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.exe.config
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.csproj.ResolveComReference.cache
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fBaoCao.resources
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fGiaHanGT.resources
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fMain.resources
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.Form1.resources
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fSignUp.resources
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fSuaHV.resources
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fSuaKH.resources
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fSuaNV.resources
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fSuaSP.resources
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fSuaTB.resources
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fThemHV.resources
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fThemKH.resources
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fThemNV.resources
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fThemSP.resources
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fThemTB.resources
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fXemGT.resources
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.Properties.Resources.resources
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.XtraReport1.resources
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.csproj.GenerateResource.cache
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.exe.licenses
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.csproj.CoreCompileInputs.cache
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym.B3F19A2A.Up2Date
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.exe
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.pdb
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\Interop.Accessibility.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\Interop.ADODB.dll
+C:\Users\nguye\Desktop\New folder\PhongGym3Lop\PhongGym3Lop\obj\Debug\Interop.ADOMD.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\PhongGym3Lop.exe.config
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\PhongGym3Lop.exe
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\PhongGym3Lop.pdb
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Charts.v24.2.Core.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.CodeParser.v24.2.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Data.Desktop.v24.2.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Data.v24.2.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.DataAccess.v24.2.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.DataAccess.v24.2.UI.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Drawing.v24.2.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Office.v24.2.Core.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Pdf.v24.2.Core.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.PivotGrid.v24.2.Core.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Printing.v24.2.Core.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.RichEdit.v24.2.Core.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.RichEdit.v24.2.Export.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Sparkline.v24.2.Core.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Utils.v24.2.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Utils.v24.2.UI.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Xpo.v24.2.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraBars.v24.2.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraCharts.v24.2.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraCharts.v24.2.Extensions.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraCharts.v24.2.UI.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraCharts.v24.2.Wizard.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraEditors.v24.2.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraGauges.v24.2.Core.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraGrid.v24.2.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraLayout.v24.2.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraNavBar.v24.2.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraPivotGrid.v24.2.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraPrinting.v24.2.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraReports.v24.2.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraReports.v24.2.Extensions.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraRichEdit.v24.2.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraTreeList.v24.2.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraVerticalGrid.v24.2.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\System.Text.Json.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\System.Memory.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraDiagram.v24.2.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Diagram.v24.2.Core.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Pdf.v24.2.Drawing.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.DataVisualization.v24.2.Core.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Images.v24.2.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\EnvDTE.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\System.ValueTuple.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\System.Buffers.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\stdole.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.MSXML.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Charts.v24.2.Core.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Drawing.v24.2.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Data.v24.2.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.DataAccess.v24.2.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.DataAccess.v24.2.UI.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Office.v24.2.Core.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Pdf.v24.2.Core.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.PivotGrid.v24.2.Core.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Printing.v24.2.Core.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.RichEdit.v24.2.Core.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Sparkline.v24.2.Core.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Data.Desktop.v24.2.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Utils.v24.2.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Utils.v24.2.UI.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Xpo.v24.2.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraBars.v24.2.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraCharts.v24.2.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraCharts.v24.2.UI.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraCharts.v24.2.Wizard.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraEditors.v24.2.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraGauges.v24.2.Core.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraGrid.v24.2.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraLayout.v24.2.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraNavBar.v24.2.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraPivotGrid.v24.2.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraPrinting.v24.2.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraReports.v24.2.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraReports.v24.2.Extensions.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraRichEdit.v24.2.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraTreeList.v24.2.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraVerticalGrid.v24.2.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.XtraDiagram.v24.2.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Diagram.v24.2.Core.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\DevExpress.Pdf.v24.2.Drawing.xml
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.csproj.AssemblyReference.cache
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.csproj.SuggestedBindingRedirects.cache
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.exe.config
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\obj\Debug\Interop.Accessibility.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\obj\Debug\Interop.ADODB.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\obj\Debug\Interop.ADOMD.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.csproj.ResolveComReference.cache
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fBaoCao.resources
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fGiaHanGT.resources
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fMain.resources
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.Form1.resources
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fSignUp.resources
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fSuaHV.resources
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fSuaKH.resources
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fSuaNV.resources
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fSuaSP.resources
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fSuaTB.resources
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fThemHV.resources
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fThemKH.resources
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fThemNV.resources
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fThemSP.resources
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fThemTB.resources
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.fXemGT.resources
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.Properties.Resources.resources
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.XtraReport1.resources
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.csproj.GenerateResource.cache
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.exe.licenses
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.csproj.CoreCompileInputs.cache
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym.B3F19A2A.Up2Date
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.exe
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\obj\Debug\PhongGym3Lop.pdb
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.VisualStudio.Shell.Interop.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.VisualStudio.Shell.Interop.8.0.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.VisualStudio.OLE.Interop.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.dll
+C:\Users\nguye\Desktop\QLPhongGym\PhongGym3Lop\PhongGym3Lop\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.8.0.dll
